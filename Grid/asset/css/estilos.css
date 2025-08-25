@@ -1,0 +1,112 @@
+* { 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.grid-container {
+    display: grid;
+    grid-template-areas: 
+    "header header"
+    "nav main"
+    "footer footer"
+    ;
+    grid-template-columns: 18em 1fr;
+    grid-template-rows: 4em 1fr 4em;
+}
+
+
+header {
+    grid-area: header;
+    line-height: 4rem;
+    background-color: rgb(21, 76, 124);
+    color: white;
+    text-align: center;
+}
+
+
+
+main {
+    grid-area: main;
+    background-color: aliceblue;
+    padding: 1rem;
+}
+
+
+.stock {
+    color: darkgray;
+}
+
+.card {
+    display: flex;
+    background-color: white;
+    min-height: 100px;
+    flex-direction: column;
+    flex-grow: 1;
+    text-align: center;
+}
+
+.card .btn {
+    background-color: rgb(21, 76, 124);
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 0;
+    text-align: center;
+}
+
+.card img {
+    margin: 0.5rem;
+    height: auto;
+    width: auto;
+ 
+    flex-grow: 1;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 0rem;
+}
+
+footer {
+    grid-area: footer;
+    background-color: white;
+    text-align:center ;
+    line-height: 4em;
+}
+
+body {
+    margin: 0px;
+    font-family: "roboto";
+    color: dimgrey;
+}
+
+
+nav {
+    grid-area: nav;
+    background-color: aliceblue;
+    min-height: calc(100vh - 10rem);
+    padding: 0 1.5rem;
+}
+
+
+.nav ul li {
+    list-style: none;
+    margin: 0px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
